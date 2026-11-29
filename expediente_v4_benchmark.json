@@ -1,0 +1,752 @@
+[
+  {
+    "indice": 1,
+    "timestamp_utc": "2026-11-29T15:08:11.726791+00:00",
+    "hash_anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0381,
+    "tasa_estado_111": 0.1348,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 2.201,
+    "sello_sha256": "5db2376b70f55f3baadde585154bdf3cb8f7d574a5b928b6f79558627b1e7fdc"
+  },
+  {
+    "indice": 2,
+    "timestamp_utc": "2026-11-29T15:08:11.729344+00:00",
+    "hash_anterior": "5db2376b70f55f3baadde585154bdf3cb8f7d574a5b928b6f79558627b1e7fdc",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.043,
+    "tasa_estado_111": 0.3672,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 36.72%"
+    ],
+    "latencia_cuantica_ms": 2.246,
+    "sello_sha256": "56e739b2b99f9c4f28f9d0cb5e4e2a7d7bbe842157e9d51091e3bce8b1965979"
+  },
+  {
+    "indice": 3,
+    "timestamp_utc": "2026-11-29T15:08:11.738474+00:00",
+    "hash_anterior": "56e739b2b99f9c4f28f9d0cb5e4e2a7d7bbe842157e9d51091e3bce8b1965979",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0352,
+    "tasa_estado_111": 0.1328,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 7.761,
+    "sello_sha256": "559689573f7e69e326f29444e85fdee178e5c3cb4669c66121522241672509a2"
+  },
+  {
+    "indice": 4,
+    "timestamp_utc": "2026-11-29T15:08:11.740517+00:00",
+    "hash_anterior": "559689573f7e69e326f29444e85fdee178e5c3cb4669c66121522241672509a2",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0371,
+    "tasa_estado_111": 0.3857,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 38.57%"
+    ],
+    "latencia_cuantica_ms": 1.796,
+    "sello_sha256": "f46a2158cbe6a4669d394d594c4a720d4bffad1e87827a2b171fe12b74833d53"
+  },
+  {
+    "indice": 5,
+    "timestamp_utc": "2026-11-29T15:08:11.742682+00:00",
+    "hash_anterior": "f46a2158cbe6a4669d394d594c4a720d4bffad1e87827a2b171fe12b74833d53",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.125,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.94,
+    "sello_sha256": "c9bd2af135676fadda829df2b9e150e4c1187918c58791025ae166665cb0584f"
+  },
+  {
+    "indice": 6,
+    "timestamp_utc": "2026-11-29T15:08:11.744912+00:00",
+    "hash_anterior": "c9bd2af135676fadda829df2b9e150e4c1187918c58791025ae166665cb0584f",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0273,
+    "tasa_estado_111": 0.3867,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 38.67%"
+    ],
+    "latencia_cuantica_ms": 1.914,
+    "sello_sha256": "d230dafe403dddb01c42e3063cb99c2b3952272bd32439ea6f1d5f71e8c254e5"
+  },
+  {
+    "indice": 7,
+    "timestamp_utc": "2026-11-29T15:08:11.747153+00:00",
+    "hash_anterior": "d230dafe403dddb01c42e3063cb99c2b3952272bd32439ea6f1d5f71e8c254e5",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0312,
+    "tasa_estado_111": 0.1016,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.903,
+    "sello_sha256": "e2867ce3bef75553b82dbf360804fa26f3f8560a42aefa5338b5b072d834b994"
+  },
+  {
+    "indice": 8,
+    "timestamp_utc": "2026-11-29T15:08:11.749380+00:00",
+    "hash_anterior": "e2867ce3bef75553b82dbf360804fa26f3f8560a42aefa5338b5b072d834b994",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0303,
+    "tasa_estado_111": 0.3818,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 38.18%"
+    ],
+    "latencia_cuantica_ms": 1.876,
+    "sello_sha256": "d6c561ecc0895f3779d5036efe181d12fa23ab2fe56e15809ea8dd4e9123a385"
+  },
+  {
+    "indice": 9,
+    "timestamp_utc": "2026-11-29T15:08:11.751652+00:00",
+    "hash_anterior": "d6c561ecc0895f3779d5036efe181d12fa23ab2fe56e15809ea8dd4e9123a385",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0322,
+    "tasa_estado_111": 0.1309,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.898,
+    "sello_sha256": "8a8ccf84bb0d357ae7dea09a8a2c2d39e7746eb9ff345aa2443a575177814f4c"
+  },
+  {
+    "indice": 10,
+    "timestamp_utc": "2026-11-29T15:08:11.753928+00:00",
+    "hash_anterior": "8a8ccf84bb0d357ae7dea09a8a2c2d39e7746eb9ff345aa2443a575177814f4c",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.042,
+    "tasa_estado_111": 0.3721,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 37.21%"
+    ],
+    "latencia_cuantica_ms": 1.891,
+    "sello_sha256": "b2bf5810539fb3e21155193b6d9838d5b16f222acf65a726cef9357b138dadfc"
+  },
+  {
+    "indice": 11,
+    "timestamp_utc": "2026-11-29T15:08:11.756309+00:00",
+    "hash_anterior": "b2bf5810539fb3e21155193b6d9838d5b16f222acf65a726cef9357b138dadfc",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0361,
+    "tasa_estado_111": 0.1338,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.993,
+    "sello_sha256": "8a6e05dc84a5cf61d3b6ad6e5cc85ab1a72965993ff29a8a42098604349de10d"
+  },
+  {
+    "indice": 12,
+    "timestamp_utc": "2026-11-29T15:08:11.758613+00:00",
+    "hash_anterior": "8a6e05dc84a5cf61d3b6ad6e5cc85ab1a72965993ff29a8a42098604349de10d",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0244,
+    "tasa_estado_111": 0.377,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 37.70%"
+    ],
+    "latencia_cuantica_ms": 1.888,
+    "sello_sha256": "bc423c8627c2c5ed219adcec8a156056234b375bf0aacc16d4bc36b548669e41"
+  },
+  {
+    "indice": 13,
+    "timestamp_utc": "2026-11-29T15:08:11.760895+00:00",
+    "hash_anterior": "bc423c8627c2c5ed219adcec8a156056234b375bf0aacc16d4bc36b548669e41",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0312,
+    "tasa_estado_111": 0.1338,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.871,
+    "sello_sha256": "0c1e7864b03d27889759077d825a9961db0de465067bd6d9dd287aba7b13e720"
+  },
+  {
+    "indice": 14,
+    "timestamp_utc": "2026-11-29T15:08:11.763192+00:00",
+    "hash_anterior": "0c1e7864b03d27889759077d825a9961db0de465067bd6d9dd287aba7b13e720",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0381,
+    "tasa_estado_111": 0.4131,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 41.31%"
+    ],
+    "latencia_cuantica_ms": 1.873,
+    "sello_sha256": "77d190989275a0896ccf2292d663fe60bcd156c958367e83be1eaabdd7383968"
+  },
+  {
+    "indice": 15,
+    "timestamp_utc": "2026-11-29T15:08:11.769866+00:00",
+    "hash_anterior": "77d190989275a0896ccf2292d663fe60bcd156c958367e83be1eaabdd7383968",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.1377,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 6.227,
+    "sello_sha256": "a48a10a537ee84e173065240d4b4056ee547caf2db08c9612314ad3c85a9974c"
+  },
+  {
+    "indice": 16,
+    "timestamp_utc": "2026-11-29T15:08:11.772350+00:00",
+    "hash_anterior": "a48a10a537ee84e173065240d4b4056ee547caf2db08c9612314ad3c85a9974c",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.043,
+    "tasa_estado_111": 0.3975,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 39.75%"
+    ],
+    "latencia_cuantica_ms": 1.986,
+    "sello_sha256": "b13fd35d66ca8786c1fbaee034beb8df9fe61c5f5f75f54a977ebef350b5ce98"
+  },
+  {
+    "indice": 17,
+    "timestamp_utc": "2026-11-29T15:08:11.774789+00:00",
+    "hash_anterior": "b13fd35d66ca8786c1fbaee034beb8df9fe61c5f5f75f54a977ebef350b5ce98",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0508,
+    "tasa_estado_111": 0.1299,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.938,
+    "sello_sha256": "ca7fcbc7b10f5f89ecd2cc1bcdcb3c56a136b350aeccb48a0073248f61ce7748"
+  },
+  {
+    "indice": 18,
+    "timestamp_utc": "2026-11-29T15:08:11.777099+00:00",
+    "hash_anterior": "ca7fcbc7b10f5f89ecd2cc1bcdcb3c56a136b350aeccb48a0073248f61ce7748",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.3789,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 37.89%"
+    ],
+    "latencia_cuantica_ms": 1.904,
+    "sello_sha256": "3e3ad51fa09776be0c46b6d7261d33b84712cc4da26476c9792fc151560b7829"
+  },
+  {
+    "indice": 19,
+    "timestamp_utc": "2026-11-29T15:08:11.779446+00:00",
+    "hash_anterior": "3e3ad51fa09776be0c46b6d7261d33b84712cc4da26476c9792fc151560b7829",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0322,
+    "tasa_estado_111": 0.1465,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.917,
+    "sello_sha256": "5727c89db8e650dba7dae74033ef7c458559e6f06be6b1936afa34c81b98e7ef"
+  },
+  {
+    "indice": 20,
+    "timestamp_utc": "2026-11-29T15:08:11.781778+00:00",
+    "hash_anterior": "5727c89db8e650dba7dae74033ef7c458559e6f06be6b1936afa34c81b98e7ef",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.043,
+    "tasa_estado_111": 0.3896,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 38.96%"
+    ],
+    "latencia_cuantica_ms": 1.882,
+    "sello_sha256": "465027489054fcd868059fee58ce60f5446e19a974ca3bc62aa31a94d67a41da"
+  },
+  {
+    "indice": 21,
+    "timestamp_utc": "2026-11-29T15:08:11.785962+00:00",
+    "hash_anterior": "465027489054fcd868059fee58ce60f5446e19a974ca3bc62aa31a94d67a41da",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0303,
+    "tasa_estado_111": 0.1279,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 3.752,
+    "sello_sha256": "20ca71052758a4a2faab7e4b7158b33c16eba9f00bfc8131cbf5a964e25cf021"
+  },
+  {
+    "indice": 22,
+    "timestamp_utc": "2026-11-29T15:08:11.788372+00:00",
+    "hash_anterior": "20ca71052758a4a2faab7e4b7158b33c16eba9f00bfc8131cbf5a964e25cf021",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0312,
+    "tasa_estado_111": 0.3818,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 38.18%"
+    ],
+    "latencia_cuantica_ms": 1.931,
+    "sello_sha256": "a7d64cda6d18a2f7840993c11611a0ff419c6cb4d09014ec4f1746f69681bee0"
+  },
+  {
+    "indice": 23,
+    "timestamp_utc": "2026-11-29T15:08:11.790774+00:00",
+    "hash_anterior": "a7d64cda6d18a2f7840993c11611a0ff419c6cb4d09014ec4f1746f69681bee0",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0303,
+    "tasa_estado_111": 0.1348,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.906,
+    "sello_sha256": "cd7cc51c001c04ea5711db301d6b903f1b478fc2a09eaf681beb9cc7688aa4d8"
+  },
+  {
+    "indice": 24,
+    "timestamp_utc": "2026-11-29T15:08:11.793174+00:00",
+    "hash_anterior": "cd7cc51c001c04ea5711db301d6b903f1b478fc2a09eaf681beb9cc7688aa4d8",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0381,
+    "tasa_estado_111": 0.374,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 37.40%"
+    ],
+    "latencia_cuantica_ms": 1.91,
+    "sello_sha256": "09bb0fa4256b3064338d06325ab6e117271aad1d6b18316e40f86b019518c954"
+  },
+  {
+    "indice": 25,
+    "timestamp_utc": "2026-11-29T15:08:11.795582+00:00",
+    "hash_anterior": "09bb0fa4256b3064338d06325ab6e117271aad1d6b18316e40f86b019518c954",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.126,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.911,
+    "sello_sha256": "f532fe850d3499f3fb7788af0459b6b6d8d55e26b7431a61035502d55989efa0"
+  },
+  {
+    "indice": 26,
+    "timestamp_utc": "2026-11-29T15:08:11.798112+00:00",
+    "hash_anterior": "f532fe850d3499f3fb7788af0459b6b6d8d55e26b7431a61035502d55989efa0",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0283,
+    "tasa_estado_111": 0.4102,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 41.02%"
+    ],
+    "latencia_cuantica_ms": 2.012,
+    "sello_sha256": "595917db2cdcdbf0e74a0a6371ce80d067df9462f68bb40f05c03a6c077a80f2"
+  },
+  {
+    "indice": 27,
+    "timestamp_utc": "2026-11-29T15:08:11.800504+00:00",
+    "hash_anterior": "595917db2cdcdbf0e74a0a6371ce80d067df9462f68bb40f05c03a6c077a80f2",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.043,
+    "tasa_estado_111": 0.125,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.867,
+    "sello_sha256": "4a3658378513e7710813de5f0cc1230caf74939c568b7e031793f3e00f36af94"
+  },
+  {
+    "indice": 28,
+    "timestamp_utc": "2026-11-29T15:08:11.802961+00:00",
+    "hash_anterior": "4a3658378513e7710813de5f0cc1230caf74939c568b7e031793f3e00f36af94",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0381,
+    "tasa_estado_111": 0.3926,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 39.26%"
+    ],
+    "latencia_cuantica_ms": 1.91,
+    "sello_sha256": "5b4fdc7608fc4c2658945227be2bec98e2739a91b9a26fb92a82be5127a1e7a9"
+  },
+  {
+    "indice": 29,
+    "timestamp_utc": "2026-11-29T15:08:11.805443+00:00",
+    "hash_anterior": "5b4fdc7608fc4c2658945227be2bec98e2739a91b9a26fb92a82be5127a1e7a9",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0312,
+    "tasa_estado_111": 0.1416,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.927,
+    "sello_sha256": "130ce9d22e8a348a41fe5136b3bbf06ced7c3441a2402c82ffdc200af4f0b895"
+  },
+  {
+    "indice": 30,
+    "timestamp_utc": "2026-11-29T15:08:11.807899+00:00",
+    "hash_anterior": "130ce9d22e8a348a41fe5136b3bbf06ced7c3441a2402c82ffdc200af4f0b895",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0322,
+    "tasa_estado_111": 0.3994,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 39.94%"
+    ],
+    "latencia_cuantica_ms": 1.889,
+    "sello_sha256": "81f826909ee22b0c68db793b7fedd0399cb2f3508102362bd19fe3e0d0c70555"
+  },
+  {
+    "indice": 31,
+    "timestamp_utc": "2026-11-29T15:08:11.810336+00:00",
+    "hash_anterior": "81f826909ee22b0c68db793b7fedd0399cb2f3508102362bd19fe3e0d0c70555",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0303,
+    "tasa_estado_111": 0.1318,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.882,
+    "sello_sha256": "bfe253a3a867d62dad907f55275b80219baef5237c9197e866e678182cd2be40"
+  },
+  {
+    "indice": 32,
+    "timestamp_utc": "2026-11-29T15:08:11.812833+00:00",
+    "hash_anterior": "bfe253a3a867d62dad907f55275b80219baef5237c9197e866e678182cd2be40",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0371,
+    "tasa_estado_111": 0.3867,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 38.67%"
+    ],
+    "latencia_cuantica_ms": 1.893,
+    "sello_sha256": "5d1705b2ee9d229dea0ca10ac893342d58e3e0ef9e3926e81a849761afeadcf0"
+  },
+  {
+    "indice": 33,
+    "timestamp_utc": "2026-11-29T15:08:11.815324+00:00",
+    "hash_anterior": "5d1705b2ee9d229dea0ca10ac893342d58e3e0ef9e3926e81a849761afeadcf0",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.1094,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.891,
+    "sello_sha256": "85df3b4e77626444bb208653d76b65e7e442b915c3912a3406180fee151da8d1"
+  },
+  {
+    "indice": 34,
+    "timestamp_utc": "2026-11-29T15:08:11.817844+00:00",
+    "hash_anterior": "85df3b4e77626444bb208653d76b65e7e442b915c3912a3406180fee151da8d1",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0361,
+    "tasa_estado_111": 0.3652,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 36.52%"
+    ],
+    "latencia_cuantica_ms": 1.892,
+    "sello_sha256": "4b80e1c0b81dc2e397922a37b7cd762318b97a432682f8ccd59d1f1db339ba16"
+  },
+  {
+    "indice": 35,
+    "timestamp_utc": "2026-11-29T15:08:11.820370+00:00",
+    "hash_anterior": "4b80e1c0b81dc2e397922a37b7cd762318b97a432682f8ccd59d1f1db339ba16",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0381,
+    "tasa_estado_111": 0.1357,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.905,
+    "sello_sha256": "e743d3a89ae5bbc8fafcd54d341e3ace3f4ac30f1974a4f0f20382ccec9bbcee"
+  },
+  {
+    "indice": 36,
+    "timestamp_utc": "2026-11-29T15:08:11.822921+00:00",
+    "hash_anterior": "e743d3a89ae5bbc8fafcd54d341e3ace3f4ac30f1974a4f0f20382ccec9bbcee",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.4043,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 40.43%"
+    ],
+    "latencia_cuantica_ms": 1.899,
+    "sello_sha256": "d7c3c3bb00339bb7c747b5ab718ac070f0592eae5adef776d5042fdff327b5f0"
+  },
+  {
+    "indice": 37,
+    "timestamp_utc": "2026-11-29T15:08:11.825461+00:00",
+    "hash_anterior": "d7c3c3bb00339bb7c747b5ab718ac070f0592eae5adef776d5042fdff327b5f0",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0273,
+    "tasa_estado_111": 0.1318,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.876,
+    "sello_sha256": "1cb3ead8d8443844000f9a5a183ec444ee19b7b616f17871e48619a67b8e06ab"
+  },
+  {
+    "indice": 38,
+    "timestamp_utc": "2026-11-29T15:08:11.828014+00:00",
+    "hash_anterior": "1cb3ead8d8443844000f9a5a183ec444ee19b7b616f17871e48619a67b8e06ab",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0391,
+    "tasa_estado_111": 0.4033,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 40.33%"
+    ],
+    "latencia_cuantica_ms": 1.886,
+    "sello_sha256": "99cc4d1bb9feaf5222d25c09dbf2600284892539db5a6a8b2dfc91f6d1043441"
+  },
+  {
+    "indice": 39,
+    "timestamp_utc": "2026-11-29T15:08:11.830598+00:00",
+    "hash_anterior": "99cc4d1bb9feaf5222d25c09dbf2600284892539db5a6a8b2dfc91f6d1043441",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0312,
+    "tasa_estado_111": 0.1475,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.887,
+    "sello_sha256": "852062daca8ac652994c6c27bc5bd7cf3316c98a45258a81801abbe5cf9ab683"
+  },
+  {
+    "indice": 40,
+    "timestamp_utc": "2026-11-29T15:08:11.833202+00:00",
+    "hash_anterior": "852062daca8ac652994c6c27bc5bd7cf3316c98a45258a81801abbe5cf9ab683",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.042,
+    "tasa_estado_111": 0.3662,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 36.62%"
+    ],
+    "latencia_cuantica_ms": 1.907,
+    "sello_sha256": "dfe1516d02d12cc0e41126b874a517ce06f37b7b6a179c8612d5b13ce6f760db"
+  },
+  {
+    "indice": 41,
+    "timestamp_utc": "2026-11-29T15:08:11.835919+00:00",
+    "hash_anterior": "dfe1516d02d12cc0e41126b874a517ce06f37b7b6a179c8612d5b13ce6f760db",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.041,
+    "tasa_estado_111": 0.1396,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.998,
+    "sello_sha256": "0794734dd5ef897e52aa59914481c0478fa8ed87f30feda7f642a98a56a53af0"
+  },
+  {
+    "indice": 42,
+    "timestamp_utc": "2026-11-29T15:08:11.838544+00:00",
+    "hash_anterior": "0794734dd5ef897e52aa59914481c0478fa8ed87f30feda7f642a98a56a53af0",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0391,
+    "tasa_estado_111": 0.3652,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 36.52%"
+    ],
+    "latencia_cuantica_ms": 1.893,
+    "sello_sha256": "c74cbe74dba9bb041356fba777b67d6e726dfa39187d5687694ff17626ffa0a3"
+  },
+  {
+    "indice": 43,
+    "timestamp_utc": "2026-11-29T15:08:11.841187+00:00",
+    "hash_anterior": "c74cbe74dba9bb041356fba777b67d6e726dfa39187d5687694ff17626ffa0a3",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0381,
+    "tasa_estado_111": 0.1064,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.909,
+    "sello_sha256": "8b1b7bed8eccd8f743cac8a7bd9d0ee4b84f4250b564a4d42a76e497cea64d17"
+  },
+  {
+    "indice": 44,
+    "timestamp_utc": "2026-11-29T15:08:11.843836+00:00",
+    "hash_anterior": "8b1b7bed8eccd8f743cac8a7bd9d0ee4b84f4250b564a4d42a76e497cea64d17",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0371,
+    "tasa_estado_111": 0.3721,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 37.21%"
+    ],
+    "latencia_cuantica_ms": 1.888,
+    "sello_sha256": "cda12af53b6176066a4cf2a5854ce80deec29e3a77f166c1b088cbe146319be0"
+  },
+  {
+    "indice": 45,
+    "timestamp_utc": "2026-11-29T15:08:11.846503+00:00",
+    "hash_anterior": "cda12af53b6176066a4cf2a5854ce80deec29e3a77f166c1b088cbe146319be0",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.1309,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.9,
+    "sello_sha256": "18acaa48a0ccbec9ba3341e1f2f34b2a3c92ba68630fe4ddd2cb8d0f3dc57ff6"
+  },
+  {
+    "indice": 46,
+    "timestamp_utc": "2026-11-29T15:08:11.849195+00:00",
+    "hash_anterior": "18acaa48a0ccbec9ba3341e1f2f34b2a3c92ba68630fe4ddd2cb8d0f3dc57ff6",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0322,
+    "tasa_estado_111": 0.3799,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 37.99%"
+    ],
+    "latencia_cuantica_ms": 1.908,
+    "sello_sha256": "456c071af6741ec6b1acfb799f8973391db4cd8fc006448705bb69b0df78add2"
+  },
+  {
+    "indice": 47,
+    "timestamp_utc": "2026-11-29T15:08:11.851895+00:00",
+    "hash_anterior": "456c071af6741ec6b1acfb799f8973391db4cd8fc006448705bb69b0df78add2",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0342,
+    "tasa_estado_111": 0.1328,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.9,
+    "sello_sha256": "149f119490d09dbb320873e457ff5371faf0ea9651d986cd3ec89e0eda5d7172"
+  },
+  {
+    "indice": 48,
+    "timestamp_utc": "2026-11-29T15:08:11.854600+00:00",
+    "hash_anterior": "149f119490d09dbb320873e457ff5371faf0ea9651d986cd3ec89e0eda5d7172",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0352,
+    "tasa_estado_111": 0.3975,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 39.75%"
+    ],
+    "latencia_cuantica_ms": 1.889,
+    "sello_sha256": "79e0997fc102cfa47e8d48c6311662f1ea869caf44c1f2130185b73bc0489d02"
+  },
+  {
+    "indice": 49,
+    "timestamp_utc": "2026-11-29T15:08:11.857317+00:00",
+    "hash_anterior": "79e0997fc102cfa47e8d48c6311662f1ea869caf44c1f2130185b73bc0489d02",
+    "escenario": "OPERACION_ESTANDAR",
+    "theta_riesgo_rad": 1.1,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.0479,
+    "tasa_estado_111": 0.123,
+    "decision_malla": "APROBADO_OPERATIVO",
+    "motivos_pco": [],
+    "latencia_cuantica_ms": 1.898,
+    "sello_sha256": "364f91c9a134a2f7f5ed01dc5b7ee77095e1371f56eb81fab41f4016898a3f9a"
+  },
+  {
+    "indice": 50,
+    "timestamp_utc": "2026-11-29T15:08:11.860054+00:00",
+    "hash_anterior": "364f91c9a134a2f7f5ed01dc5b7ee77095e1371f56eb81fab41f4016898a3f9a",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "tasa_ruido_fisico": 0.04,
+    "tasa_estado_111": 0.4082,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2 |111> 40.82%"
+    ],
+    "latencia_cuantica_ms": 1.906,
+    "sello_sha256": "0c6deb9e1bf10bb27d1780a14ae6143471ca4de0da9e60bb245a76da64ba0fa0"
+  }
+]

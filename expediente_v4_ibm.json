@@ -1,0 +1,30 @@
+[
+  {
+    "indice": 1,
+    "timestamp_utc": "2026-11-29T14:31:36.457606+00:00",
+    "hash_anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+    "qpu_real": "ibm_kingston",
+    "job_id": "dc63e9uq4uuc73ab1gag",
+    "escenario": "CONSIGNA_AGRESIVA_SHADOW_IT",
+    "theta_riesgo_rad": 2.25,
+    "shots": 1024,
+    "conteos_reales": {
+      "011": 429,
+      "111": 394,
+      "000": 97,
+      "100": 82,
+      "101": 6,
+      "010": 6,
+      "001": 5,
+      "110": 5
+    },
+    "tasa_ruido_fisico": 0.0215,
+    "tasa_estado_111": 0.3848,
+    "decision_malla": "BLOQUEADO_INTERRUPTOR_MAESTRO",
+    "motivos_pco": [
+      "PCO-2: estado prohibido |111> (38.48%) supera umbral (25%)"
+    ],
+    "latencia_qpu_ms": 34055.86,
+    "sello_sha256": "7bfbb49dc464f568b78cbfc0f96ff61a4bf0255f0f84548925848ffe3b231aa3"
+  }
+]

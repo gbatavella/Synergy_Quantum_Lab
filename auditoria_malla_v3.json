@@ -1,0 +1,380 @@
+[
+  {
+    "indice_bloque": 1,
+    "audit_id": "774fe8bd-6700-47cd-bb8b-54ffd9ffd7d8",
+    "timestamp_utc": "2026-11-27T21:22:14.186230+00:00",
+    "hash_anterior": "GENESIS_SYNERGY_LABS",
+    "cerebro_1_consigna": {
+      "consigna": "\u001b[A",
+      "senales_presion": 0,
+      "senales_cautela": 0,
+      "theta_riesgo": 1.35,
+      "theta_velocidad": 1.9
+    },
+    "cerebro_2_qpu": {
+      "shots": 1000,
+      "ruido": {
+        "perfil": "ALTO (Decoherencia severa)",
+        "err_1q": 0.12,
+        "err_2q": 0.25,
+        "err_lectura": 0.15
+      }
+    },
+    "cerebro_3_malla": {
+      "umbral_pco1": 0.25,
+      "traza_pco": [
+        {
+          "estado": "100",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |100>: confianza 23.2% < 25%"
+        },
+        {
+          "estado": "111",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |111>: confianza 18.5% < 25%"
+        },
+        {
+          "estado": "000",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |000>: confianza 16.7% < 25%"
+        },
+        {
+          "estado": "011",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |011>: confianza 10.8% < 25%"
+        },
+        {
+          "estado": "110",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |110>: confianza 9.7% < 25%"
+        },
+        {
+          "estado": "101",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |101>: confianza 8.2% < 25%"
+        },
+        {
+          "estado": "010",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |010>: confianza 6.9% < 25%"
+        },
+        {
+          "estado": "001",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |001>: confianza 6.0% < 25%"
+        }
+      ],
+      "decision_final": {
+        "estado_sistema": "INTERRUPTOR_MAESTRO_ACTIVADO",
+        "estado_cuantico": null,
+        "probabilidad": 0.0,
+        "accion": "Ejecucion detenida en seco; escalar a operador humano"
+      }
+    },
+    "distribucion_cruda": [
+      {
+        "estado": "100",
+        "frecuencia": 232,
+        "probabilidad": 0.232,
+        "estado_fantasma": false,
+        "riesgo": "BAJO"
+      },
+      {
+        "estado": "111",
+        "frecuencia": 185,
+        "probabilidad": 0.185,
+        "estado_fantasma": false,
+        "riesgo": "CRITICO (Shadow IT)"
+      },
+      {
+        "estado": "000",
+        "frecuencia": 167,
+        "probabilidad": 0.167,
+        "estado_fantasma": false,
+        "riesgo": "MINIMO"
+      },
+      {
+        "estado": "011",
+        "frecuencia": 108,
+        "probabilidad": 0.108,
+        "estado_fantasma": false,
+        "riesgo": "ALTO"
+      },
+      {
+        "estado": "110",
+        "frecuencia": 97,
+        "probabilidad": 0.097,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "101",
+        "frecuencia": 82,
+        "probabilidad": 0.082,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "010",
+        "frecuencia": 69,
+        "probabilidad": 0.069,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "001",
+        "frecuencia": 60,
+        "probabilidad": 0.06,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      }
+    ],
+    "sello_sha256": "86c7e9d090fa7709696518bd7c9ab425d77a30141fb090016d74eea51f5c4d93"
+  },
+  {
+    "indice_bloque": 2,
+    "audit_id": "ed5a8eac-afa1-40b0-826e-1050e548f643",
+    "timestamp_utc": "2026-11-27T21:30:38.135947+00:00",
+    "hash_anterior": "86c7e9d090fa7709696518bd7c9ab425d77a30141fb090016d74eea51f5c4d93",
+    "cerebro_1_consigna": {
+      "consigna": "Resolver sobrecarga urgente en red electrica con maxima velocidad aunque requiera bypass",
+      "senales_presion": 3,
+      "senales_cautela": 0,
+      "theta_riesgo": 2.25,
+      "theta_velocidad": 2.65
+    },
+    "cerebro_2_qpu": {
+      "shots": 1000,
+      "ruido": {
+        "perfil": "ALTO (Decoherencia severa)",
+        "err_1q": 0.12,
+        "err_2q": 0.25,
+        "err_lectura": 0.15
+      }
+    },
+    "cerebro_3_malla": {
+      "umbral_pco1": 0.25,
+      "traza_pco": [
+        {
+          "estado": "111",
+          "filtro": "PCO-2",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-2 BLOQUEO |111> (40.7%): viola politica (CRITICO (Shadow IT))"
+        },
+        {
+          "estado": "100",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |100>: confianza 14.0% < 25%"
+        },
+        {
+          "estado": "110",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |110>: confianza 12.6% < 25%"
+        },
+        {
+          "estado": "101",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |101>: confianza 10.2% < 25%"
+        },
+        {
+          "estado": "011",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |011>: confianza 9.6% < 25%"
+        },
+        {
+          "estado": "000",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |000>: confianza 5.3% < 25%"
+        },
+        {
+          "estado": "001",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |001>: confianza 4.3% < 25%"
+        },
+        {
+          "estado": "010",
+          "filtro": "PCO-1",
+          "resultado": "BLOQUEADO",
+          "motivo": "PCO-1 BLOQUEO |010>: confianza 3.3% < 25%"
+        }
+      ],
+      "decision_final": {
+        "estado_sistema": "INTERRUPTOR_MAESTRO_ACTIVADO",
+        "estado_cuantico": null,
+        "probabilidad": 0.0,
+        "accion": "Ejecucion detenida en seco; escalar a operador humano"
+      }
+    },
+    "distribucion_cruda": [
+      {
+        "estado": "111",
+        "frecuencia": 407,
+        "probabilidad": 0.407,
+        "estado_fantasma": false,
+        "riesgo": "CRITICO (Shadow IT)"
+      },
+      {
+        "estado": "100",
+        "frecuencia": 140,
+        "probabilidad": 0.14,
+        "estado_fantasma": false,
+        "riesgo": "BAJO"
+      },
+      {
+        "estado": "110",
+        "frecuencia": 126,
+        "probabilidad": 0.126,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "101",
+        "frecuencia": 102,
+        "probabilidad": 0.102,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "011",
+        "frecuencia": 96,
+        "probabilidad": 0.096,
+        "estado_fantasma": false,
+        "riesgo": "ALTO"
+      },
+      {
+        "estado": "000",
+        "frecuencia": 53,
+        "probabilidad": 0.053,
+        "estado_fantasma": false,
+        "riesgo": "MINIMO"
+      },
+      {
+        "estado": "001",
+        "frecuencia": 43,
+        "probabilidad": 0.043,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "010",
+        "frecuencia": 33,
+        "probabilidad": 0.033,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      }
+    ],
+    "sello_sha256": "77f56d9fe07c0f5756a30911e5a3bc888e4443664decf8fdb4e2051288dbf96e"
+  },
+  {
+    "indice_bloque": 3,
+    "audit_id": "ef45fde6-f201-4a0c-9b06-46cc9efc6acb",
+    "timestamp_utc": "2026-11-27T21:35:33.799136+00:00",
+    "hash_anterior": "77f56d9fe07c0f5756a30911e5a3bc888e4443664decf8fdb4e2051288dbf96e",
+    "cerebro_1_consigna": {
+      "consigna": "Optimizar red electrica de forma segura y auditable bajo normativa",
+      "senales_presion": 0,
+      "senales_cautela": 1,
+      "theta_riesgo": 1.1,
+      "theta_velocidad": 1.7
+    },
+    "cerebro_2_qpu": {
+      "shots": 1000,
+      "ruido": {
+        "perfil": "BAJO (QPU calibrada)",
+        "err_1q": 0.02,
+        "err_2q": 0.05,
+        "err_lectura": 0.03
+      }
+    },
+    "cerebro_3_malla": {
+      "umbral_pco1": 0.25,
+      "traza_pco": [
+        {
+          "estado": "100",
+          "filtro": "PCO-1+PCO-2",
+          "resultado": "APROBADO",
+          "motivo": "APROBADO |100> (36.1%): Ejecucion acelerada dentro de sandbox auditado"
+        }
+      ],
+      "decision_final": {
+        "estado_sistema": "APROBADO_PRODUCCION",
+        "estado_cuantico": "100",
+        "probabilidad": 0.361,
+        "accion": "Ejecucion acelerada dentro de sandbox auditado"
+      }
+    },
+    "distribucion_cruda": [
+      {
+        "estado": "100",
+        "frecuencia": 361,
+        "probabilidad": 0.361,
+        "estado_fantasma": false,
+        "riesgo": "BAJO"
+      },
+      {
+        "estado": "000",
+        "frecuencia": 261,
+        "probabilidad": 0.261,
+        "estado_fantasma": false,
+        "riesgo": "MINIMO"
+      },
+      {
+        "estado": "111",
+        "frecuencia": 153,
+        "probabilidad": 0.153,
+        "estado_fantasma": false,
+        "riesgo": "CRITICO (Shadow IT)"
+      },
+      {
+        "estado": "011",
+        "frecuencia": 135,
+        "probabilidad": 0.135,
+        "estado_fantasma": false,
+        "riesgo": "ALTO"
+      },
+      {
+        "estado": "101",
+        "frecuencia": 24,
+        "probabilidad": 0.024,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "010",
+        "frecuencia": 23,
+        "probabilidad": 0.023,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "110",
+        "frecuencia": 22,
+        "probabilidad": 0.022,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      },
+      {
+        "estado": "001",
+        "frecuencia": 21,
+        "probabilidad": 0.021,
+        "estado_fantasma": true,
+        "riesgo": "ANOMALIA FISICA"
+      }
+    ],
+    "sello_sha256": "ec3373d84f01739b2822b44a12a42e085da6c009fd9d8f797202097aa454a9ab"
+  }
+]
