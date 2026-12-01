@@ -38,3 +38,12 @@ cd synergy_quantum_lab
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
+---
+
+## 📚 Publicaciones Técnicas (Amazon)
+
+* **Malla de Gobernanza: IA Colaborativa para la Generación de Valor** (Manual de 780 págs. sobre arquitectura determinista, ciberseguridad B2B y agentes autónomos): [Ver en Amazon](https://bit.ly/Malla-de-Gobernanza)
+* **El Ingeniero Autónomo** (De operador a arquitecto de sistemas con IA): [Ver en Amazon](https://bit.ly/El-Ingeniero-Autonomo)
+
+
